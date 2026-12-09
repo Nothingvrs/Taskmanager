@@ -4,7 +4,7 @@
 
 Список задач в виде карточек: фильтры, сортировка, редактирование, теги, даты и повторы. Данные сохраняются в localStorage.
 
-**Демо:** <https://nothingvrs.github.io/479791-taskmanager-10/>
+**Демо:** <https://nothingvrs.github.io/Taskmanager/>
 
 ![Доска задач](screenshots/board.png)
 
